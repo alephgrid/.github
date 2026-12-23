@@ -43,6 +43,7 @@
 | Repository | What it is |
 |:--|:--|
 | [`alephgrid`](https://github.com/alephgrid/alephgrid) | The product: engine and server in Rust, browser client in TypeScript, MCP server |
+| [`website`](https://github.com/alephgrid/website) | The site and documentation at alephgrid.dev |
 
 <div align="center">
 <sub>Apache-2.0 · every feature included · <a href="https://alephgrid.dev/">alephgrid.dev</a></sub>
