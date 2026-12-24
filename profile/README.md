@@ -38,7 +38,7 @@
   <img src="https://raw.githubusercontent.com/alephgrid/.github/main/profile/assets/hero-light.gif" width="100%" alt="From Home, a workbook of 10,000,000 made-up flights opens. The grid scrolls past row five million, a filter keeps 500,089 rows, and Summarize makes a table by carrier and then a column chart.">
 </picture>
 
-<sub>Recorded from the current source code, with made-up data and waiting time cut. The released 0.1.0 is older: agents there only read.</sub>
+<sub>Recorded from the app, with made-up data and waiting time cut.</sub>
 
 | Repository | What it is |
 |:--|:--|
